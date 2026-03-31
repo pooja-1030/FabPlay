@@ -1,0 +1,175 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - region "Notifications (F8)":
+      - list
+    - region "Notifications alt+T"
+    - generic [ref=e3]:
+      - navigation [ref=e4]:
+        - generic [ref=e5]:
+          - link "Fabplay":
+            - /url: "#"
+            - img "Fabplay"
+          - generic [ref=e6]:
+            - link "How It Works" [ref=e7] [cursor=pointer]:
+              - /url: "#how-it-works"
+            - link "Why Fabplay" [ref=e8] [cursor=pointer]:
+              - /url: "#why-fabplay"
+            - link "FAQ" [ref=e9] [cursor=pointer]:
+              - /url: "#faq"
+            - link "Start Free Trial" [ref=e10] [cursor=pointer]:
+              - /url: "#cta"
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - img "Stylish retail store interior" [ref=e13]
+          - img "Modern cafe interior" [ref=e14]
+          - img "High-end shopping mall interior" [ref=e15]
+        - generic [ref=e18]:
+          - heading "Your Brand Has a Sound. Let's Find It." [level=1] [ref=e19]:
+            - text: Your Brand Has a Sound.
+            - text: Let's Find It.
+          - paragraph [ref=e20]: AI-powered playlists built from your brand identity. Royalty-free. All day.
+          - link "Get Your Brand's Sound" [ref=e21] [cursor=pointer]:
+            - /url: "#cta"
+            - text: Get Your Brand's Sound
+            - img
+          - paragraph [ref=e22]: Free trial. No credit card.
+      - generic [ref=e24]:
+        - heading "Generic playlists kill your brand vibe." [level=2] [ref=e25]
+        - paragraph [ref=e26]: Your store's music is the first thing customers feel. Off-brand music costs you attention, dwell time, and sales — research shows on-brand music boosts spending by up to 40%.
+      - generic [ref=e28]:
+        - heading "Three steps. Minutes, not days." [level=2] [ref=e29]
+        - generic [ref=e30]:
+          - generic [ref=e31]:
+            - img [ref=e33]
+            - generic [ref=e36]: Step 1
+            - heading "Share your brand" [level=3] [ref=e37]
+            - paragraph [ref=e38]: Upload your details and store photos
+          - generic [ref=e39]:
+            - img [ref=e41]
+            - generic [ref=e43]: Step 2
+            - heading "AI builds your sound" [level=3] [ref=e44]
+            - paragraph [ref=e45]: Fabplay analyzes your brand and creates your unique sound profile
+          - generic [ref=e46]:
+            - img [ref=e48]
+            - generic [ref=e50]: Step 3
+            - heading "Play on-brand, all day" [level=3] [ref=e51]
+            - paragraph [ref=e52]: Get royalty-free playlists curated for every part of your day
+        - link "Start Your Free Trial" [ref=e54] [cursor=pointer]:
+          - /url: "#cta"
+          - text: Start Your Free Trial
+          - img
+      - generic [ref=e56]:
+        - heading "Built for busy brand owners." [level=2] [ref=e57]
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - img [ref=e61]
+            - generic [ref=e70]:
+              - heading "Always on-brand" [level=3] [ref=e71]
+              - paragraph [ref=e72]: AI-curated to your brand personality — not someone's Spotify taste
+          - generic [ref=e73]:
+            - img [ref=e75]
+            - generic [ref=e79]:
+              - heading "Royalty-free" [level=3] [ref=e80]
+              - paragraph [ref=e81]: 100,000+ licensed tracks. Zero copyright headaches
+          - generic [ref=e82]:
+            - img [ref=e84]
+            - generic [ref=e86]:
+              - heading "Ready in minutes" [level=3] [ref=e87]
+              - paragraph [ref=e88]: Upload, generate, play. No music expertise needed
+          - generic [ref=e89]:
+            - img [ref=e91]
+            - generic [ref=e92]:
+              - heading "You're in control" [level=3] [ref=e93]
+              - paragraph [ref=e94]: Review, adjust, approve. Nothing plays without your say
+      - generic [ref=e96]:
+        - heading "Brands that sound like themselves." [level=2] [ref=e97]
+        - generic [ref=e98]:
+          - img "Pepperfry" [ref=e99]
+          - img "USPA"
+          - img "Pizza Hut"
+          - img "Lenskart"
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - generic [ref=e102]: 500+
+            - paragraph [ref=e103]: Stores using Fabplay
+          - generic [ref=e104]:
+            - generic [ref=e105]: 100K+
+            - paragraph [ref=e106]: Licensed tracks
+          - generic [ref=e107]:
+            - generic [ref=e108]: 10K+
+            - paragraph [ref=e109]: Playlists generated
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - img [ref=e113]
+              - img [ref=e115]
+              - img [ref=e117]
+              - img [ref=e119]
+              - img [ref=e121]
+            - paragraph [ref=e123]: "\"Fabplay completely changed how our stores feel. Customers comment on the music all the time now.\""
+            - generic [ref=e124]:
+              - paragraph [ref=e125]: Priya Sharma
+              - paragraph [ref=e126]: Brand Manager, Luxe Boutique
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - img [ref=e129]
+              - img [ref=e131]
+              - img [ref=e133]
+              - img [ref=e135]
+              - img [ref=e137]
+            - paragraph [ref=e139]: "\"We went from random Spotify playlists to a perfectly curated sound in under 10 minutes. Game changer.\""
+            - generic [ref=e140]:
+              - paragraph [ref=e141]: Arjun Mehta
+              - paragraph [ref=e142]: Operations Head, Brew & Bean Cafés
+          - generic [ref=e143]:
+            - generic [ref=e144]:
+              - img [ref=e145]
+              - img [ref=e147]
+              - img [ref=e149]
+              - img [ref=e151]
+              - img [ref=e153]
+            - paragraph [ref=e155]: "\"The AI nailed our brand vibe on the first try. Our lobby music finally matches our identity.\""
+            - generic [ref=e156]:
+              - paragraph [ref=e157]: Sneha Kapoor
+              - paragraph [ref=e158]: Marketing Director, The Grand Hotels
+      - generic [ref=e160]:
+        - heading "Quick answers." [level=2] [ref=e161]
+        - generic [ref=e162]:
+          - heading "How long does setup take?" [level=3] [ref=e164]:
+            - button "How long does setup take?" [ref=e165] [cursor=pointer]:
+              - text: How long does setup take?
+              - img [ref=e166]
+          - heading "Can I control what plays?" [level=3] [ref=e169]:
+            - button "Can I control what plays?" [ref=e170] [cursor=pointer]:
+              - text: Can I control what plays?
+              - img [ref=e171]
+      - generic [ref=e174]:
+        - heading "Ready to hear your brand?" [level=2] [ref=e175]
+        - link "Get Your Brand's Sound" [ref=e176] [cursor=pointer]:
+          - /url: "#cta"
+          - text: Get Your Brand's Sound
+          - img
+        - paragraph [ref=e177]: Free. No credit card. No commitment.
+      - contentinfo [ref=e178]:
+        - generic [ref=e179]:
+          - generic [ref=e180]:
+            - generic:
+              - img "Fabplay - Your Place. Your Music."
+            - generic [ref=e181]:
+              - link "About" [ref=e182] [cursor=pointer]:
+                - /url: "#"
+              - link "Contact" [ref=e183] [cursor=pointer]:
+                - /url: "#"
+              - link "Privacy" [ref=e184] [cursor=pointer]:
+                - /url: "#"
+              - link "Terms" [ref=e185] [cursor=pointer]:
+                - /url: "#"
+            - paragraph [ref=e186]: Part of the HT Media family
+          - generic [ref=e187]: © 2026 Fabplay. All rights reserved.
+  - complementary "Edit with Lovable" [ref=e188]:
+    - link "Edit with Lovable" [ref=e189] [cursor=pointer]:
+      - /url: https://lovable.dev/projects/a1c152cf-05da-491a-b229-e3aa921f6452?utm_source=lovable-badge
+      - generic [ref=e190]: Edit with
+      - img [ref=e191]
+    - button "Dismiss" [ref=e196] [cursor=pointer]:
+      - img [ref=e197]
